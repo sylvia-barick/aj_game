@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Project Path="RelicStack.csproj" />
+  <Project Path="RelicStack.Tests.PlayMode.csproj" />
+  <Project Path="RelicStack.Tests.EditMode.csproj" />
+  <Project Path="RelicStack.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>

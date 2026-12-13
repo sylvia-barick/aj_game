@@ -1,0 +1,18 @@
+{
+    "name": "RelicStack.Editor",
+    "rootNamespace": "RelicStack.Tools",
+    "references": [
+        "RelicStack"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,38 @@
+# Unity generated folders (rebuilt by the editor)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# Builds: apps, packages and installers are made from the project, not stored in it
+[Bb]uild/
+[Bb]uilds/
+*.app
+*.apk
+*.aab
+*.unitypackage
+
+# IDE and OS files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+.vs/
+.idea/
+.vscode/
+.DS_Store
+*.tmp
+crashlytics-build.properties
